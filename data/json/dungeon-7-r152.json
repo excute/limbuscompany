@@ -1,0 +1,477 @@
+[
+  {
+    "name": "잊혀진 자들",
+    "normal_floors": "1층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "속하지 못하는",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "카지노 푸어",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "공장 자동화",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1, 2층"
+  },
+  {
+    "name": "사랑할 수 없는",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1, 2층"
+  },
+  {
+    "name": "못과 망치",
+    "normal_floors": "1층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "신앙과 침식",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "마주하지 않는",
+    "normal_floors": "3층",
+    "hard_floors": "2, 3층"
+  },
+  {
+    "name": "둥지, 공방, 기술",
+    "normal_floors": "1, 2층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "낙화",
+    "normal_floors": "3층",
+    "hard_floors": "2, 3층"
+  },
+  {
+    "name": "흘리는 것들",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "변하지 않는",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "레이크 월드",
+    "normal_floors": "2층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "기어오는 심연",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "악으로 규정되는",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "저택의 부산물",
+    "normal_floors": "3층",
+    "hard_floors": "1층"
+  },
+  {
+    "name": "어느 세계",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "마음이 어긋나는",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "다시 열린 라만차랜드",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "끝나지 않는 행렬",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "꿈이 끝나는",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "사대 가문과 욕망",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "바라볼 수밖에 없는",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "현혹, 방황, 불신",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "교본",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "검과 작품",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "끊어지지 않는",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "헬스 치킨",
+    "normal_floors": "2층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "우.미.다",
+    "normal_floors": "2층",
+    "hard_floors": "2, 3층"
+  },
+  {
+    "name": "20번구의 기적",
+    "normal_floors": "4층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "20번구의 기적 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "육참골단",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "육참골단 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "시간살인시간",
+    "normal_floors": "4, 5층",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "시간살인시간 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "워프특급 살인사건",
+    "normal_floors": "4, 5층",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "워프특급 살인사건 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "LCB 정기검진",
+    "normal_floors": "4, 5층",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "LCB 정기검진 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "심야청소",
+    "normal_floors": "4, 5층",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "심야청소 BokGak",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "절차탁춘",
+    "normal_floors": "5층",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "타래 엮기",
+    "normal_floors": "5층",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "경험기억",
+    "normal_floors": "5층",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "자색 정오의 시련",
+    "normal_floors": "4층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "탄환이 찍은 마침표",
+    "normal_floors": "4층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "증오와 절망",
+    "normal_floors": "4층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "호박색 어스름의 시련",
+    "normal_floors": "4, 5층",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "1호선",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "2호선",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "3호선",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "4호선 - 제 3 구간",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "4호선 - 제 4 구간",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "5호선",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "가르고 베는 이들",
+    "normal_floors": "5층",
+    "hard_floors": "4층"
+  },
+  {
+    "name": "베어낼 것",
+    "normal_floors": "2, 3층",
+    "hard_floors": "1, 2층"
+  },
+  {
+    "name": "꿰고 뚫는 이들",
+    "normal_floors": "5층",
+    "hard_floors": "4층"
+  },
+  {
+    "name": "꿰뚫을 것",
+    "normal_floors": "2, 3층",
+    "hard_floors": "1, 2층"
+  },
+  {
+    "name": "부수고 깨뜨릴 이들",
+    "normal_floors": "5층",
+    "hard_floors": "4층"
+  },
+  {
+    "name": "바스라질 것",
+    "normal_floors": "2, 3층",
+    "hard_floors": "1, 2층"
+  },
+  {
+    "name": "억눌린 분노",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "해방된 분노",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정에 짓눌리는 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "빠져드는 색욕",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "옭아매는 색욕",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정에 홀리는 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "헛도는 나태",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "멎어버린 나태",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정 앞에 게으른 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "먹어치운 탐식",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "넘쳐흐른 탐식",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정에 굶주린 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "전락하는 우울",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "가라앉은 우울",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정에 침수된 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "허세짙은 오만",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "독선적인 오만",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정에 복종한 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "초라한 질투",
+    "normal_floors": "4, 5층",
+    "hard_floors": "3, 4층"
+  },
+  {
+    "name": "처량한 질투",
+    "normal_floors": "없음",
+    "hard_floors": "5층"
+  },
+  {
+    "name": "감정으로 평가된 것",
+    "normal_floors": "3층",
+    "hard_floors": "2층"
+  },
+  {
+    "name": "타오르는 일렁임",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "화왕지절",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "새어나온 적혈",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "시산혈해",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "어지러운 파동",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "이상진역",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "부서뜨리는 외력",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "파죽지세",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "잠겨드는 아림",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "침잠쇄도",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "내쉬어진 한숨",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "순환호흡",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  },
+  {
+    "name": "차오르는 동력",
+    "normal_floors": "없음",
+    "hard_floors": "3층"
+  },
+  {
+    "name": "벽력섬전",
+    "normal_floors": "없음",
+    "hard_floors": "4, 5층"
+  }
+]
