@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>림버스 컴퍼니 정보 뷰어</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>림버스 컴퍼니 정보 뷰어</h1>
+    <nav>
+      <button class="tab-btn active" data-tab="gifts">E.G.O 기프트</button>
+      <button class="tab-btn" data-tab="dungeon">던전 카드팩</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── Gift Tab ─────────────────────────────────── -->
+    <section id="tab-gifts" class="tab-content active">
+      <div class="toolbar">
+        <input type="search" id="gift-search" placeholder="기프트 이름 검색…" autocomplete="off" />
+        <div class="filter-row">
+          <label>
+            <span>등급</span>
+            <select id="gift-grade">
+              <option value="">전체</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </label>
+          <label>
+            <span>분류</span>
+            <select id="gift-category">
+              <option value="">전체</option>
+            </select>
+          </label>
+          <label>
+            <span>획득 카드팩 난이도</span>
+            <select id="gift-difficulty">
+              <option value="">전체</option>
+              <option value="일반">일반</option>
+              <option value="하드">하드</option>
+              <option value="익스트림">익스트림</option>
+            </select>
+          </label>
+          <label>
+            <span>합성 획득</span>
+            <select id="gift-synth">
+              <option value="">전체</option>
+              <option value="yes">있음</option>
+              <option value="no">없음</option>
+            </select>
+          </label>
+          <label>
+            <span>데이터셋</span>
+            <select id="gift-dataset">
+              <option value="all">전체</option>
+              <option value="basic">기본 7 키워드</option>
+              <option value="other">기타 키워드</option>
+              <option value="themed">테마</option>
+            </select>
+          </label>
+        </div>
+        <div class="result-count" id="gift-count"></div>
+      </div>
+
+      <div id="gift-list" class="card-grid"></div>
+    </section>
+
+    <!-- ── Dungeon Tab ──────────────────────────────── -->
+    <section id="tab-dungeon" class="tab-content">
+      <div class="toolbar">
+        <input type="search" id="dungeon-search" placeholder="카드팩 이름 검색…" autocomplete="off" />
+        <div class="filter-row">
+          <label>
+            <span>일반 출현 층</span>
+            <select id="dungeon-normal-floor">
+              <option value="">전체</option>
+            </select>
+          </label>
+          <label>
+            <span>하드 출현 층</span>
+            <select id="dungeon-hard-floor">
+              <option value="">전체</option>
+            </select>
+          </label>
+        </div>
+        <div class="result-count" id="dungeon-count"></div>
+      </div>
+      <div id="dungeon-table-wrap">
+        <table id="dungeon-table">
+          <thead>
+            <tr>
+              <th>카드팩 이름</th>
+              <th>일반 출현 층</th>
+              <th>하드 출현 층</th>
+            </tr>
+          </thead>
+          <tbody id="dungeon-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>데이터 출처: 나무위키 (CC BY-NC-SA 2.0 KR) | 원 저작권: Project Moon</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

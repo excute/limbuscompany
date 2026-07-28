@@ -1,0 +1,4425 @@
+[
+  {
+    "name": "C형 정리 요원 장비 세트",
+    "grade": 4,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "충전 역장 추가"
+    ]
+  },
+  {
+    "name": "E식 차원 단검",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "합성 재료",
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "N사 고정팀 가방",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "집단: N사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "W사 보급 모자",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "가시 전투화",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "집단: LCE"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "적중",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "가시나무 관",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "환상체: 단 한번의 악과 수백 가지의 선행"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "정신력 회복"
+    ],
+    "opponent_effects": [
+      "정신력 감소"
+    ]
+  },
+  {
+    "name": "가족의 원망",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 돈키호테"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "가치처분",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 티페리트"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "갇힌 구더기",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "환상체: 황금빛의 사과"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "강인환",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 가씨 가문"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "강제 얽힘 시퀀스 장치",
+    "grade": 3,
+    "category": "진동",
+    "event": [
+      "집단: 유로지비"
+    ],
+    "tags": [
+      "획득 카드팩: 하드",
+      "획득 한정 카드팩: 다른 자가 진폭 변환 역시 해제한다"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "강화 문신 - 중지",
+    "grade": 2,
+    "category": "타격",
+    "event": [
+      "집단: 중지"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "강화제 Mk.4",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "집단: LCE"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "거대한 선물 보따리",
+    "grade": 2,
+    "category": "호흡",
+    "event": [
+      "집단: 선물 공장"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "거미줄",
+    "grade": 1,
+    "category": "범용",
+    "event": [
+      "집단: 거미집"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "거울 속의 꽃",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "집단: H사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "거짓 광배",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "환상체: 나는 비워내느니"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "검은 장부",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 심상 속 주민 집단: 검계, 흑운회"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "결정화된 혈액",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 혈귀, 피주머니"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "경고장",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "경멸의 시선의 경멸",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 경멸의 나선"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "경혈식 글레이브",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 카세티"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "고래의 심장",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "캐릭터: 창백한 고래"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "고위험 작전용 장비",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "집단: 림버스 컴퍼니"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "고초",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "환상체: 단 한번의 악과 수백 가지의 선행"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "정신력 회복"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "고풍스러운 페이퍼 나이프",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 무에나"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "과충전된 배터리",
+    "grade": 4,
+    "category": "충전",
+    "event": [
+      "캐릭터: 사샤"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 시작",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "괴문자 부적",
+    "grade": 2,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여"
+    ]
+  },
+  {
+    "name": "굴레",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "환상체: 장미 표지판"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "굴절 유리관",
+    "grade": 4,
+    "category": "침잠",
+    "event": [
+      "캐릭터: 마왕 히스클리프"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "귀신 들린 신발",
+    "grade": 2,
+    "category": "침잠",
+    "event": [
+      "환상체: 분홍신"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "그림자 괴물",
+    "grade": 3,
+    "category": "진동",
+    "event": [
+      "환상체: 아늑한 침대"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 횟수 부여",
+      "공격 레벨 감소 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "그림자 삿갓",
+    "grade": 3,
+    "category": "참격",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "근접 전술 교본",
+    "grade": 3,
+    "category": "호흡",
+    "event": [
+      "집단: 마침표 사무소"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "금속 구성체",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 켈시"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "기름때 찌든 스패너",
+    "grade": 1,
+    "category": "진동",
+    "event": [
+      "집단: 어금니 보트 센터"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여"
+    ]
+  },
+  {
+    "name": "기쁜 봉제인형",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "집단: 선물 공장"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "긴급 부여형 수사관 배지",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "깨어질 화포",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "깨진 안경",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 동랑"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "꼬미의 작은 선물",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "캐릭터: 베르길리우스?"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "낙수의 잔",
+    "grade": 3,
+    "category": "진동",
+    "event": [
+      "집단: 유로지비"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "날개 모양 양초",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "집단: 새벽 사무소 캐릭터: 필립"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "전투 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "날카로운 실과 바늘",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 닭도리"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "낡은 도포",
+    "grade": 4,
+    "category": "참격",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "낡은 칼자루",
+    "grade": 3,
+    "category": "참격",
+    "event": [
+      "집단: 흑운회, 검계"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "남겨진 차원 건틀릿",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "노이즈 섞인 무전기",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "환상체: 1.76 MHz"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "녹슨 시계침",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "녹슨 칼자루",
+    "grade": 3,
+    "category": "참격",
+    "event": [
+      "캐릭터: 주막 손님 집단: 검계, 흑운회"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "누군가 놓쳐버린 사원증",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "집단: 림버스 컴퍼니"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "합 위력 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "누군가의 단말기",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "캐릭터: 소라"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [
+      "최종 위력 증가"
+    ],
+    "opponent_effects": [
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "누군가의 푸른 검",
+    "grade": 2,
+    "category": "호흡",
+    "event": [
+      "캐릭터: 렌"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "전투 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "눈물로 벼려낸 검",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "환상체: 절망의 기사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "다한 쓸모, 맺힌 증오",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "환상체: 증오의 여왕"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "달궈진 놋쇠",
+    "grade": 4,
+    "category": "화상",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "달궈진 망치",
+    "grade": 3,
+    "category": "진동",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "달을 담은 술잔",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 링"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "대양전 접지 플러그",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 꿈꾸는 전기양"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "완전 공명",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "덕목 - 용",
+    "grade": 2,
+    "category": "",
+    "event": [
+      "캐릭터: 가시춘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "덕목 - 인",
+    "grade": 2,
+    "category": "",
+    "event": [
+      "캐릭터: 가시춘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "덕목 - 지",
+    "grade": 2,
+    "category": "",
+    "event": [
+      "캐릭터: 가시춘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "데스페라도",
+    "grade": 4,
+    "category": "관통",
+    "event": [],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "도둑맞은 해결사 잡지",
+    "grade": 3,
+    "category": "타격",
+    "event": [
+      "캐릭터: 키라"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 현혹",
+      "획득 한정 카드팩: 방황",
+      "획득 한정 카드팩: 불신"
+    ],
+    "ally_conditions": [
+      "완전 공명",
+      "턴 시작",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "도시를 사랑하는 당신을 위한",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "환상체: 당신은 강해졌나요, 너 맞아볼래? 매우?"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "등장 전용 붐박스",
+    "grade": 2,
+    "category": "타격",
+    "event": [
+      "집단: 중지"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "떨어진 한 방울",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 혈귀"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "출혈 위력 부여"
+    ]
+  },
+  {
+    "name": "떼구름",
+    "grade": 4,
+    "category": "참격",
+    "event": [
+      "집단: 흑운회"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "뜨거운 육즙 다리살",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "집단: K사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "라만차랜드 자유이용권",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "로열 젤리 퍼퓸",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "환상체: 여왕벌"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "마법소녀의 애정 어린 선물",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "환상체: 증오의 여왕"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "마을을 지킬 작살",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 피쿼드타운"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "마음을 닫는 붉은 천",
+    "grade": 3,
+    "category": "참격",
+    "event": [
+      "캐릭터: 홍원 군주 홍루"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "만능 도구",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 알비나"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "만화경",
+    "grade": 3,
+    "category": "범용",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "말린 시테러",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 시테러"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "먹어치우는 큐브",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "먹장구름",
+    "grade": 4,
+    "category": "침잠",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "메트로놈",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 증기 운반 기계"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "모든 것의 본능",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 약지"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "모든 것의 뼈대",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 약지"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "모든 악의 끝",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "집단: 피쿼드호 캐릭터: 창백한 고래"
+    ],
+    "tags": [
+      "합성 재료",
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "모형 저택 오르골",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "집단: 워더링하이츠"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "목이 뻑뻑 가슴살",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "집단: K사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "못과 망치",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: N사 광신도"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "완전 공명"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "못과 망치의 책",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "집단: N사 광신도"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "묘각",
+    "grade": 2,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "묵시적 계약 갱신",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "환상체: 마탄의 사수"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "물 속의 달",
+    "grade": 3,
+    "category": "호흡",
+    "event": [
+      "집단: H사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": [
+      "파열 위력 부여"
+    ]
+  },
+  {
+    "name": "미니어처 대관람차",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "민무늬 코등이",
+    "grade": 1,
+    "category": "참격",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "바스라진 목제 형구",
+    "grade": 2,
+    "category": "참격",
+    "event": [
+      "캐릭터: 김삿갓"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "박수 짝짝!",
+    "grade": 4,
+    "category": "진동",
+    "event": [
+      "환상체: 단수어"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "반짝이는 폐품",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 크랲게"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "밝게 빛나는 등불",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 아이린"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "백자연적",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 김삿갓"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "뱀 허물",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 꿈틀거리는 이단 심문관"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "버틀러식 포박술",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 넬리"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "범작",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "집단: 약지"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "변형 추출 : AEDD",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "환상체: 충격지네"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "충전 위력 획득"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "보급형 K사 앰플",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "집단: K사"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "본국검보",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "합성 재료",
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "전투 시작"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "봉이 인형",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "캐릭터: 봉이"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "부동",
+    "grade": 4,
+    "category": "참격",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "부리 모양 목걸이",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "환상체: 징벌 새"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "부서진 바이올린",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 힌들리"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "부서진 칼날",
+    "grade": 3,
+    "category": "호흡",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "부치지 못한 편지",
+    "grade": 4,
+    "category": "파열",
+    "event": [
+      "캐릭터: 이상"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여",
+      "공격 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "부화하지 않은 불씨",
+    "grade": 4,
+    "category": "화상",
+    "event": [
+      "환상체: 홍염나방"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "분홍 꽃잎",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "환상체: 알리우네"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "분홍빛 꽃잎다발",
+    "grade": 4,
+    "category": "침잠",
+    "event": [
+      "환상체: 알리우네"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 종료",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여",
+      "진동 위력 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "불 꺼진 랜턴",
+    "grade": 1,
+    "category": "진동",
+    "event": [
+      "환상체: 아늑한 침대"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "불 꺼진 촛대",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 아늑한 침대"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "공격 레벨 감소 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "불결함",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "집단: N사 광신도"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "불타는 운명",
+    "grade": 4,
+    "category": "화상",
+    "event": [
+      "환상체: 종말 달력"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "붉게 얽힌 거미집",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 거미집"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "붉은 색술",
+    "grade": 3,
+    "category": "참격",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "붉은색 넥타이",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "집단: 리우 협회"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "빛바랜 시계 케이스",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "상납된 시가",
+    "grade": 4,
+    "category": "진동",
+    "event": [
+      "집단: 엄지"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "새겨넣어진 괴문자",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "새하얀 캔버스",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "집단: 약지"
+    ],
+    "tags": [
+      "합성 재료",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "생강꽃 가지",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 개화 E.G.O::동백"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "생강꽃, 안경 그리고 전해진 편지",
+    "grade": 4,
+    "category": "파열",
+    "event": [
+      "캐릭터: 이상, 동백, 동랑"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "턴 시작",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여",
+      "공격 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "생체 발전형 배터리",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "서릿발 발자국",
+    "grade": 4,
+    "category": "침잠",
+    "event": [
+      "환상체: 바바야가"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "선물",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "집단: 선물 공장 환상체: 산돌프"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "선불 시간 영수증",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "선택 받지 못한 자",
+    "grade": 2,
+    "category": "침잠",
+    "event": [
+      "환상체: 절망의 기사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "소흥주",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 취수야객"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "손거울",
+    "grade": 3,
+    "category": "진동",
+    "event": [
+      "캐릭터: 캐서린"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "진동 5인",
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여",
+      "방어 레벨 감소 부여",
+      "흐트러짐 구간 추가"
+    ]
+  },
+  {
+    "name": "수작",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 약지"
+    ],
+    "tags": [
+      "합성 재료",
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "수작 : 박제된 야성",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 약지 야수파"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여"
+    ]
+  },
+  {
+    "name": "수작 : 진화하는 약동",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 약지 신체파"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여"
+    ]
+  },
+  {
+    "name": "슬픈 봉제인형",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 선물 공장"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "승리의 증표",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "시테러 연구집",
+    "grade": 3,
+    "category": "",
+    "event": [
+      "캐릭터: 에기르 연구원"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "시험 추출 : 초롱",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "환상체: 요정초롱"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "파열 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "시험 추출 : 홍염살",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "환상체: 홍염나방"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "신속한 지휘",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 마침표 사무소"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "심장 리액트 모듈",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: W사, 멀티크랙 사무소"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "아이스크림 통조림",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "캐릭터: 의체 해결사 집단: P사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "아직 따뜻한 커피",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 헤세드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "안식",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "환상체: 죽은 나비들의 장례"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "암약",
+    "grade": 4,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "앞을 비추는 가스등",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "집단: 피쿼드호"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "애달픈 날숨",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "환상체: 지난 날의 침낭"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "어긋난 트랜지스터",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: 로보토미 코퍼레이션"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "얼어붙은 아우성",
+    "grade": 2,
+    "category": "침잠",
+    "event": [
+      "환상체: 바바야가 및 하위개체"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여"
+    ]
+  },
+  {
+    "name": "엇낀 시간",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "에칭 시계침",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여"
+    ]
+  },
+  {
+    "name": "열선 무기",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 키라"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 현혹",
+      "획득 한정 카드팩: 방황",
+      "획득 한정 카드팩: 불신"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "영구동력 서보모터",
+    "grade": 4,
+    "category": "충전",
+    "event": [
+      "집단: 멀티크랙 사무소"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "영속하는 인연 사슬",
+    "grade": 4,
+    "category": "타격",
+    "event": [
+      "집단: 중지"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "오더메이드",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "환상체: 당신은 강해졌나요, 너 맞아볼래? 매우?"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "오랏줄",
+    "grade": 3,
+    "category": "호흡",
+    "event": [
+      "집단: 추노꾼"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "공격 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "오래된 악보",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 스카디"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "오염된 실과 바늘",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 닭도리"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여"
+    ]
+  },
+  {
+    "name": "완전함",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: N사 광신도"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "공명",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "왕의 잔재",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "환상체: 묶인 왕"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "합 위력 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "워킹 베이스",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "환상체: 노래하는 기계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "원목 술잔",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 흑운회, 엄지"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "은빛 시계 케이스",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 시간살인시간",
+      "획득 한정 카드팩: 시간살인시간 BokGak"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "은빛 열쇠 모음",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 등대지기"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "의리 사슬",
+    "grade": 3,
+    "category": "타격",
+    "event": [
+      "집단: 중지"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "의체관절 서보모터",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: 멀티크랙 사무소"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "이전칠자",
+    "grade": 4,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "인연 얽힘",
+    "grade": 4,
+    "category": "범용",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "완전 공명",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "일반석 할인 바우처",
+    "grade": 1,
+    "category": "범용",
+    "event": [
+      "캐릭터: 워프 열차 승객"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "자율 작동식 관절",
+    "grade": 4,
+    "category": "충전",
+    "event": [
+      "집단: 멀티크랙 사무소"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "작. 형. 등장",
+    "grade": 4,
+    "category": "타격",
+    "event": [
+      "캐릭터: 리카르도"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드",
+      "획득 한정 카드팩: 강화 반격 제외"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료",
+      "전투 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "작살 의족",
+    "grade": 2,
+    "category": "호흡",
+    "event": [
+      "캐릭터: 에이해브"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "작전 승인 카드",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 림버스 컴퍼니"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "작품 : 야성",
+    "grade": 3,
+    "category": "침잠",
+    "event": [
+      "집단: 약지 야수파"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "출혈 위력 부여"
+    ]
+  },
+  {
+    "name": "작품 : 약동",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "집단: 약지 신체파"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "잔가지",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "환상체: 요정초롱"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여",
+      "공격 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "잔불",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "환상체: 홍염나방"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "장관",
+    "grade": 4,
+    "category": "참격",
+    "event": [
+      "집단: 흑운회"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "재점화 플러그",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "집단: LCE"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "잿빛 별자리의 가호",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "환상체: 절망의 기사"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "전격부",
+    "grade": 2,
+    "category": "충전",
+    "event": [
+      "집단: 사씨 가문"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "절경",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 흑운회"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "절차탁마",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "캐릭터: 가시춘"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "점화 장갑",
+    "grade": 3,
+    "category": "화상",
+    "event": [
+      "집단: LCE"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "정신 오염 가속 가스",
+    "grade": 2,
+    "category": "침잠",
+    "event": [
+      "집단: 로보토미 코퍼레이션"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "제식 복장 - 리우 협회",
+    "grade": 4,
+    "category": "화상",
+    "event": [
+      "집단: 리우 협회"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "화상 위력 부여"
+    ]
+  },
+  {
+    "name": "조각난 칼날",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "집단: 흑운회"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "조그맣고 근사한 바이올린",
+    "grade": 4,
+    "category": "범용",
+    "event": [
+      "캐릭터: 힌들리"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "중지식 너클",
+    "grade": 3,
+    "category": "타격",
+    "event": [
+      "집단: 중지"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "중지의 규율",
+    "grade": 4,
+    "category": "타격",
+    "event": [
+      "캐릭터: 리카르도"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "공명",
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "지령의 보살핌",
+    "grade": 3,
+    "category": "호흡",
+    "event": [
+      "집단: 검지"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득",
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": [
+      "침잠 횟수 부여"
+    ]
+  },
+  {
+    "name": "찰랑이는 연료통",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 청소부"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "창포검",
+    "grade": 2,
+    "category": "참격",
+    "event": [
+      "캐릭터: 김삿갓"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 경험기억"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "초정밀 시간 가속 장치",
+    "grade": 4,
+    "category": "진동",
+    "event": [
+      "집단: 유로지비"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여"
+    ]
+  },
+  {
+    "name": "치사랑",
+    "grade": 2,
+    "category": "출혈",
+    "event": [
+      "환상체: 거미봉오리"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 위력 부여",
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "치프 버틀러의 비급서",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 넬리"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "카포를 위하여",
+    "grade": 4,
+    "category": "진동",
+    "event": [
+      "캐릭터: 뇌횡"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "공명",
+      "적중",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "크랲게 뇌수 담금주",
+    "grade": 3,
+    "category": "파열",
+    "event": [
+      "캐릭터: 올가"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "파열 5인"
+    ],
+    "opponent_conditions": [
+      "흐트러짐"
+    ],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "탁마",
+    "grade": 4,
+    "category": "참격",
+    "event": [
+      "집단: 검계"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가",
+      "호흡 위력 획득"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "탐하는 가시",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "환상체: 사백송이의 장미"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "탱고 닭양념장",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "캐릭터: 닭도리"
+    ],
+    "tags": [
+      "합성 재료",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "털방울 모자",
+    "grade": 1,
+    "category": "호흡",
+    "event": [
+      "집단: 선물 공장"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 위력 획득"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "텅 빈 새장",
+    "grade": 2,
+    "category": "범용",
+    "event": [],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 타래 엮기"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "톱니 파편",
+    "grade": 2,
+    "category": "호흡",
+    "event": [
+      "집단: 톱니교단"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "통상 작전용 장비",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 림버스 컴퍼니"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: LCB 정기검진",
+      "획득 한정 카드팩: LCB 정기검진 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "트라우마 방지장",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "집단: 중앙본부"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 증오와 절망"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "퍼레이드의 가면",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "전투 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "평등",
+    "grade": 3,
+    "category": "관통",
+    "event": [
+      "집단: 마침표 사무소"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "포장용 끈",
+    "grade": 3,
+    "category": "범용",
+    "event": [
+      "집단: 선물 공장 환상체: 산돌프"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "피해량 증가"
+    ],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "포장용 상자",
+    "grade": 1,
+    "category": "범용",
+    "event": [
+      "집단: 선물 공장 환상체: 산돌프"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "적중"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [
+      "호흡 횟수 증가"
+    ],
+    "opponent_effects": []
+  },
+  {
+    "name": "피로 된 살점, 살점으로 된 피",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "캐릭터: 혈귀"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 횟수 부여"
+    ]
+  },
+  {
+    "name": "핏빛 갈기",
+    "grade": 2,
+    "category": "범용",
+    "event": [
+      "환상체: 네 발 짐승"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "하모닉스",
+    "grade": 3,
+    "category": "출혈",
+    "event": [
+      "환상체: 노래하는 기계"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "출혈 횟수 부여",
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "하츠 파워드 쥬얼",
+    "grade": 4,
+    "category": "충전",
+    "event": [
+      "캐릭터: 사샤"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "충전 5인",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "한 잔 더!",
+    "grade": 4,
+    "category": "진동",
+    "event": [
+      "환상체: 신사 요정"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "해진 삿갓",
+    "grade": 4,
+    "category": "호흡",
+    "event": [
+      "집단: 검계 캐릭터: 김삿갓"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 육참골단",
+      "획득 한정 카드팩: 육참골단 BokGak"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "혈염도",
+    "grade": 2,
+    "category": "화상",
+    "event": [
+      "집단: 흑수 - 유"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "황금으로 만든 나침반",
+    "grade": 3,
+    "category": "",
+    "event": [
+      "집단: 이베리아"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 선의의 순례"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "회전 목마 모형",
+    "grade": 4,
+    "category": "출혈",
+    "event": [
+      "집단: 혈귀, 라만차랜드"
+    ],
+    "tags": [
+      "획득 카드팩: 익스트림"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "회중시계 타입 E",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "회중시계 타입 L",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "웨이브 첫 턴",
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여",
+      "방어 레벨 감소 부여"
+    ]
+  },
+  {
+    "name": "회중시계 타입 P",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "회중시계 타입 Y",
+    "grade": 4,
+    "category": "",
+    "event": [
+      "집단: T사"
+    ],
+    "tags": [
+      "합성 획득",
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여",
+      "진동 횟수 부여"
+    ]
+  },
+  {
+    "name": "휴대용 역장 배터리",
+    "grade": 3,
+    "category": "충전",
+    "event": [
+      "집단: W사"
+    ],
+    "tags": [
+      "합성 재료",
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 워프특급 살인사건",
+      "획득 한정 카드팩: 워프특급 살인사건 BokGak"
+    ],
+    "ally_conditions": [
+      "충전 5인"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "충전 역장 추가"
+    ]
+  },
+  {
+    "name": "흑단 브로치",
+    "grade": 2,
+    "category": "파열",
+    "event": [
+      "환상체: 흑단여왕의 사과"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "턴 종료"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "파열 위력 부여",
+      "파열 횟수 부여"
+    ]
+  },
+  {
+    "name": "흑수환 - 묘",
+    "grade": 2,
+    "category": "파열",
+    "event": [
+      "집단: 흑수 - 묘"
+    ],
+    "tags": [
+      "획득 카드팩: 하드"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": []
+  },
+  {
+    "name": "흑염 파이프",
+    "grade": 3,
+    "category": "관통",
+    "event": [
+      "환상체: 마탄의 사수"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 탄환이 찍은 마침표"
+    ],
+    "ally_conditions": [],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "취약 부여"
+    ]
+  },
+  {
+    "name": "흑철마갑",
+    "grade": 2,
+    "category": "진동",
+    "event": [
+      "집단: 흑수 - 오"
+    ],
+    "tags": [
+      "획득 카드팩: 일반"
+    ],
+    "ally_conditions": [
+      "턴 시작",
+      "합 승리"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "진동 위력 부여"
+    ]
+  },
+  {
+    "name": "흘러내린 엔케팔린",
+    "grade": 2,
+    "category": "침잠",
+    "event": [
+      "집단: 로보토미 코퍼레이션"
+    ],
+    "tags": [
+      "획득 카드팩: 일반",
+      "획득 한정 카드팩: 자색 정오의 시련"
+    ],
+    "ally_conditions": [
+      "공명"
+    ],
+    "opponent_conditions": [],
+    "ally_effects": [],
+    "opponent_effects": [
+      "침잠 위력 부여",
+      "침잠 횟수 부여"
+    ]
+  }
+]
